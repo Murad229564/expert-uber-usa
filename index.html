@@ -1,0 +1,1287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drive with Uber - Earn $1,500+ Per Week | Expert Job Match</title>
+    <meta name="description" content="Join Uber as a driver and earn up to $2,000+ weekly. Flexible hours, instant pay, sign-up bonus. Start driving today with Expert Job Match.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --uber-black: #000000;
+            --uber-white: #FFFFFF;
+            --uber-green: #05A357;
+            --uber-green-dark: #048A47;
+            --expert-blue: #1E40AF;
+            --expert-blue-light: #3B82F6;
+            --text-primary: #1F2937;
+            --text-secondary: #6B7280;
+            --bg-light: #F9FAFB;
+            --border: #E5E7EB;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: white;
+        }
+
+        h1, h2, h3, h4 { font-family: 'Poppins', sans-serif; font-weight: 700; line-height: 1.2; }
+
+        .container {
+            max-width: 1240px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background: white;
+            border-bottom: 1px solid var(--border);
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-group {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--expert-blue) 0%, var(--expert-blue-light) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: 900;
+        }
+
+        .logo-text h3 {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--expert-blue);
+        }
+
+        .logo-text p {
+            font-size: 11px;
+            color: var(--text-secondary);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .partner-badge {
+            background: var(--bg-light);
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .uber-logo-text {
+            font-family: 'Poppins', sans-serif;
+            font-size: 20px;
+            font-weight: 900;
+            color: var(--uber-black);
+            letter-spacing: -0.5px;
+        }
+
+        .header-cta {
+            background: var(--uber-black);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .header-cta:hover {
+            background: #333;
+            transform: translateY(-2px);
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+            padding: 80px 24px 100px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(5, 163, 87, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 70%, rgba(30, 64, 175, 0.15) 0%, transparent 50%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            color: white;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(5, 163, 87, 0.2);
+            border: 1px solid rgba(5, 163, 87, 0.4);
+            color: var(--uber-green);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            animation: fadeInUp 0.6s ease;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            font-weight: 900;
+            margin-bottom: 24px;
+            animation: fadeInUp 0.6s ease 0.1s both;
+        }
+
+        .hero h1 .highlight {
+            color: var(--uber-green);
+        }
+
+        .hero-subtitle {
+            font-size: 22px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 40px;
+            line-height: 1.6;
+            animation: fadeInUp 0.6s ease 0.2s both;
+        }
+
+        .hero-features {
+            display: flex;
+            gap: 32px;
+            margin-bottom: 40px;
+            animation: fadeInUp 0.6s ease 0.3s both;
+        }
+
+        .hero-feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .hero-feature-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(5, 163, 87, 0.15);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .hero-feature-text h4 {
+            font-size: 16px;
+            margin-bottom: 4px;
+            color: white;
+        }
+
+        .hero-feature-text p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 16px;
+            animation: fadeInUp 0.6s ease 0.4s both;
+        }
+
+        .cta-primary {
+            background: var(--uber-green);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 18px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-primary:hover {
+            background: var(--uber-green-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(5, 163, 87, 0.4);
+        }
+
+        .cta-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            padding: 18px 40px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .cta-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        /* ===== HERO IMAGE (CSS Generated) ===== */
+        .hero-visual {
+            position: relative;
+            animation: fadeInUp 0.6s ease 0.5s both;
+        }
+
+        .car-illustration {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, rgba(5, 163, 87, 0.1) 0%, rgba(30, 64, 175, 0.1) 100%);
+            border-radius: 24px;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .car-body {
+            position: absolute;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 280px;
+            height: 120px;
+            background: linear-gradient(135deg, #2563EB 0%, #1E40AF 100%);
+            border-radius: 60px 60px 20px 20px;
+            box-shadow: 0 20px 60px rgba(37, 99, 235, 0.4);
+        }
+
+        .car-window {
+            position: absolute;
+            top: 10px;
+            left: 40px;
+            width: 200px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 30px 30px 0 0;
+        }
+
+        .car-wheel {
+            position: absolute;
+            bottom: -15px;
+            width: 50px;
+            height: 50px;
+            background: #1F2937;
+            border-radius: 50%;
+            border: 8px solid #374151;
+        }
+
+        .car-wheel.left { left: 30px; }
+        .car-wheel.right { right: 30px; }
+
+        .uber-logo-car {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-family: 'Poppins', sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+            color: rgba(255, 255, 255, 0.95);
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .road-lines {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: repeating-linear-gradient(
+                90deg,
+                rgba(255, 255, 255, 0.3) 0px,
+                rgba(255, 255, 255, 0.3) 30px,
+                transparent 30px,
+                transparent 60px
+            );
+        }
+
+        .floating-icon {
+            position: absolute;
+            background: rgba(5, 163, 87, 0.15);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(5, 163, 87, 0.3);
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 700;
+            color: white;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .icon-1 { top: 40px; left: 40px; animation-delay: 0s; }
+        .icon-2 { top: 60px; right: 60px; animation-delay: 1s; }
+        .icon-3 { bottom: 180px; left: 30px; animation-delay: 2s; }
+
+        /* ===== STATS ===== */
+        .stats {
+            background: white;
+            padding: 60px 24px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 56px;
+            font-weight: 900;
+            color: var(--uber-black);
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 8px;
+        }
+
+        .stat-number .green { color: var(--uber-green); }
+
+        .stat-label {
+            font-size: 16px;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+
+        /* ===== EARNINGS ===== */
+        .earnings {
+            padding: 100px 24px;
+            background: var(--bg-light);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-tag {
+            background: rgba(5, 163, 87, 0.1);
+            color: var(--uber-green-dark);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-size: 48px;
+            font-weight: 900;
+            margin-bottom: 16px;
+            color: var(--uber-black);
+        }
+
+        .section-subtitle {
+            font-size: 20px;
+            color: var(--text-secondary);
+        }
+
+        .earnings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .earning-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 20px;
+            padding: 36px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .earning-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--uber-green);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .earning-card:hover {
+            border-color: var(--uber-green);
+            box-shadow: 0 12px 40px rgba(5, 163, 87, 0.15);
+            transform: translateY(-4px);
+        }
+
+        .earning-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .earning-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, var(--uber-green) 0%, var(--uber-green-dark) 100%);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .earning-card h3 {
+            font-size: 24px;
+            margin-bottom: 12px;
+            color: var(--uber-black);
+        }
+
+        .earning-amount {
+            font-size: 40px;
+            font-weight: 900;
+            color: var(--uber-green);
+            font-family: 'Poppins', sans-serif;
+            margin-bottom: 12px;
+        }
+
+        .earning-card p {
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ===== HOW IT WORKS ===== */
+        .how-it-works {
+            padding: 100px 24px;
+            background: white;
+        }
+
+        .steps-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .step {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 32px;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            left: 40px;
+            top: 80px;
+            width: 2px;
+            height: calc(100% + 0px);
+            background: linear-gradient(180deg, var(--uber-green) 0%, var(--border) 100%);
+        }
+
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--uber-green) 0%, var(--uber-green-dark) 100%);
+            color: white;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: 900;
+            font-family: 'Poppins', sans-serif;
+            box-shadow: 0 8px 24px rgba(5, 163, 87, 0.3);
+        }
+
+        .step-content {
+            background: var(--bg-light);
+            padding: 32px;
+            border-radius: 20px;
+            border: 2px solid var(--border);
+        }
+
+        .step-content h3 {
+            font-size: 26px;
+            margin-bottom: 12px;
+            color: var(--uber-black);
+        }
+
+        .step-content p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+
+        .step-duration {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--uber-green);
+            color: white;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        /* ===== REQUIREMENTS ===== */
+        .requirements {
+            padding: 100px 24px;
+            background: var(--uber-black);
+            color: white;
+        }
+
+        .requirements .section-title {
+            color: white;
+        }
+
+        .requirements .section-subtitle {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .req-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+
+        .req-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 28px;
+            transition: all 0.3s ease;
+        }
+
+        .req-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: var(--uber-green);
+        }
+
+        .req-icon {
+            font-size: 40px;
+            margin-bottom: 16px;
+        }
+
+        .req-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .req-card p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* ===== BENEFITS ===== */
+        .benefits {
+            padding: 100px 24px;
+            background: white;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+
+        .benefit-card {
+            background: var(--bg-light);
+            padding: 36px;
+            border-radius: 20px;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            border-color: var(--uber-green);
+            transform: translateY(-6px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .benefit-icon {
+            width: 72px;
+            height: 72px;
+            background: linear-gradient(135deg, var(--expert-blue) 0%, var(--expert-blue-light) 100%);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 20px;
+        }
+
+        .benefit-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .benefit-card p {
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ===== TESTIMONIALS ===== */
+        .testimonials {
+            padding: 100px 24px;
+            background: var(--bg-light);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 32px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 36px;
+            border-radius: 20px;
+            border: 2px solid var(--border);
+            position: relative;
+        }
+
+        .quote-icon {
+            font-size: 56px;
+            color: var(--uber-green);
+            opacity: 0.2;
+            position: absolute;
+            top: 24px;
+            right: 24px;
+        }
+
+        .stars {
+            color: #FFB800;
+            font-size: 20px;
+            margin-bottom: 16px;
+        }
+
+        .testimonial-text {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .author {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .author-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--uber-green) 0%, var(--uber-green-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 800;
+            font-size: 22px;
+        }
+
+        .author-info h4 {
+            font-size: 17px;
+            margin-bottom: 4px;
+        }
+
+        .author-info p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        /* ===== FINAL CTA ===== */
+        .final-cta {
+            padding: 120px 24px;
+            background: linear-gradient(135deg, var(--uber-black) 0%, #1a1a1a 100%);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .final-cta::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: radial-gradient(circle at 50% 50%, rgba(5, 163, 87, 0.15) 0%, transparent 70%);
+        }
+
+        .final-cta h2 {
+            font-size: 56px;
+            color: white;
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .final-cta p {
+            font-size: 22px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 48px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .final-cta-btn {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: #0f0f0f;
+            color: rgba(255, 255, 255, 0.7);
+            padding: 60px 24px 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 48px;
+            margin-bottom: 40px;
+        }
+
+        .footer h4 {
+            color: white;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--uber-green);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 30px;
+            text-align: center;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+            .hero h1 { font-size: 42px; }
+            .section-title { font-size: 36px; }
+            .hero-features { flex-direction: column; gap: 20px; }
+            .cta-group { flex-direction: column; }
+            .car-illustration { height: 300px; }
+            .car-body { width: 220px; height: 100px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-group">
+                    <div class="logo">
+                        <div class="logo-icon">💼</div>
+                        <div class="logo-text">
+                            <h3>Expert Job Match</h3>
+                            <p>Find Your Perfect Job</p>
+                        </div>
+                    </div>
+                    <div class="partner-badge">
+                        <span>🤝</span>
+                        <span>In partnership with</span>
+                        <span class="uber-logo-text">Uber</span>
+                    </div>
+                </div>
+                <button class="header-cta" onclick="startDriving()">Start Earning</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span>🎉</span>
+                        <span>SIGN-UP BONUS: UP TO $1,500</span>
+                    </div>
+                    <h1>
+                        Drive With <span class="highlight">Uber</span><br>
+                        Earn on Your Schedule
+                    </h1>
+                    <p class="hero-subtitle">
+                        Join thousands of drivers earning $1,500-$2,000+ per week. Set your own hours, be your own boss, and get paid instantly.
+                    </p>
+
+                    <div class="hero-features">
+                        <div class="hero-feature">
+                            <div class="hero-feature-icon">💰</div>
+                            <div class="hero-feature-text">
+                                <h4>$1,500+/Week</h4>
+                                <p>Average earnings</p>
+                            </div>
+                        </div>
+                        <div class="hero-feature">
+                            <div class="hero-feature-icon">⚡</div>
+                            <div class="hero-feature-text">
+                                <h4>Instant Pay</h4>
+                                <p>Cash out anytime</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cta-group">
+                        <button class="cta-primary" onclick="startDriving()">
+                            🚗 Start Driving Today
+                        </button>
+                        <a href="#requirements" class="cta-secondary">
+                            📋 See Requirements
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="car-illustration">
+                        <div class="floating-icon icon-1">💰 $2K/week</div>
+                        <div class="floating-icon icon-2">⚡ Instant Pay</div>
+                        <div class="floating-icon icon-3">📱 Easy App</div>
+                        
+                        <div class="uber-logo-car">Uber</div>
+                        
+                        <div class="car-body">
+                            <div class="car-window"></div>
+                            <div class="car-wheel left"></div>
+                            <div class="car-wheel right"></div>
+                        </div>
+                        
+                        <div class="road-lines"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div>
+                    <div class="stat-number">5M+</div>
+                    <div class="stat-label">Active Drivers Worldwide</div>
+                </div>
+                <div>
+                    <div class="stat-number"><span class="green">$2K</span></div>
+                    <div class="stat-label">Average Weekly Earnings</div>
+                </div>
+                <div>
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Drive When You Want</div>
+                </div>
+                <div>
+                    <div class="stat-number">900+</div>
+                    <div class="stat-label">Cities Worldwide</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Earnings -->
+    <section class="earnings">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">💸 Earnings Potential</div>
+                <h2 class="section-title">How Much Can You Make?</h2>
+                <p class="section-subtitle">Real earnings from real drivers in your area</p>
+            </div>
+
+            <div class="earnings-grid">
+                <div class="earning-card">
+                    <div class="earning-icon">🕐</div>
+                    <h3>Part-Time (15-20 hrs)</h3>
+                    <div class="earning-amount">$600-800</div>
+                    <p>Perfect for side income. Drive during peak hours for maximum earnings potential.</p>
+                </div>
+                <div class="earning-card">
+                    <div class="earning-icon">⏰</div>
+                    <h3>Full-Time (40 hrs)</h3>
+                    <div class="earning-amount">$1,500-2,000</div>
+                    <p>Consistent weekly income. Replace your 9-5 with flexible driving schedule.</p>
+                </div>
+                <div class="earning-card">
+                    <div class="earning-icon">🔥</div>
+                    <h3>High Volume (50+ hrs)</h3>
+                    <div class="earning-amount">$2,500+</div>
+                    <p>Maximize your earnings. Drive during surge pricing and special events.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">🚀 Getting Started</div>
+                <h2 class="section-title">Start Driving in 3 Simple Steps</h2>
+                <p class="section-subtitle">Most drivers are approved and earning within 48 hours</p>
+            </div>
+
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Sign Up Online</h3>
+                        <p>Complete the quick online application. Share your vehicle info and upload required documents. Takes about 10 minutes to complete.</p>
+                        <span class="step-duration">⏱️ 10 minutes</span>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Get Approved</h3>
+                        <p>We'll review your application and run a quick background check. Most drivers hear back within 24-48 hours. You'll receive an email once approved.</p>
+                        <span class="step-duration">⏱️ 1-2 days</span>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Start Earning</h3>
+                        <p>Download the Uber Driver app, go online, and start accepting ride requests. Get paid instantly after every ride with Uber's instant pay feature.</p>
+                        <span class="step-duration">⏱️ Start today!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requirements -->
+    <section class="requirements" id="requirements">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag" style="background: rgba(5, 163, 87, 0.2); color: var(--uber-green);">✓ Requirements</div>
+                <h2 class="section-title">Do You Qualify?</h2>
+                <p class="section-subtitle">Most drivers meet these simple requirements</p>
+            </div>
+
+            <div class="req-grid">
+                <div class="req-card">
+                    <div class="req-icon">🎂</div>
+                    <h3>Age 21+</h3>
+                    <p>You must be at least 21 years old to drive with Uber in most cities.</p>
+                </div>
+                <div class="req-card">
+                    <div class="req-icon">🚗</div>
+                    <h3>4-Door Vehicle</h3>
+                    <p>2010 or newer vehicle in good condition. Must pass vehicle inspection.</p>
+                </div>
+                <div class="req-card">
+                    <div class="req-icon">🪪</div>
+                    <h3>Valid License</h3>
+                    <p>Valid US driver's license with at least 1 year of driving experience.</p>
+                </div>
+                <div class="req-card">
+                    <div class="req-icon">📋</div>
+                    <h3>Insurance</h3>
+                    <p>Valid auto insurance in your name or as a listed driver on policy.</p>
+                </div>
+                <div class="req-card">
+                    <div class="req-icon">✅</div>
+                    <h3>Clean Record</h3>
+                    <p>Pass background check. No major violations or criminal record.</p>
+                </div>
+                <div class="req-card">
+                    <div class="req-icon">📱</div>
+                    <h3>Smartphone</h3>
+                    <p>iPhone or Android device to use the Uber Driver app.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">🌟 Driver Benefits</div>
+                <h2 class="section-title">Why Drivers Love Uber</h2>
+                <p class="section-subtitle">More than just a paycheck</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💳</div>
+                    <h3>Instant Pay</h3>
+                    <p>Cash out up to 5 times per day. Your earnings are available instantly whenever you need them.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📅</div>
+                    <h3>Flexible Schedule</h3>
+                    <p>Drive when you want. No schedules, no bosses. Turn the app on/off anytime.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎁</div>
+                    <h3>Sign-Up Bonuses</h3>
+                    <p>Earn up to $1,500 in guaranteed bonuses when you complete your first trips.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📈</div>
+                    <h3>Surge Pricing</h3>
+                    <p>Earn 2-3x more during peak hours and high-demand times in your city.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Insurance Coverage</h3>
+                    <p>Every trip is covered by Uber's $1 million insurance policy for your protection.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Weekly Earnings</h3>
+                    <p>Track your earnings in real-time. Get detailed weekly summaries and reports.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">⭐ Success Stories</div>
+                <h2 class="section-title">Hear From Real Drivers</h2>
+                <p class="section-subtitle">Join thousands of satisfied Uber drivers</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="quote-icon">"</div>
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "I've been driving with Uber for 2 years and consistently make $1,800-2,000 per week. The flexibility is amazing - I can take days off whenever I need and still hit my income goals."
+                    </p>
+                    <div class="author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <h4>Marcus Rodriguez</h4>
+                            <p>Full-Time Driver • Los Angeles, CA</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <div class="quote-icon">"</div>
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Uber saved me when I lost my job last year. Within 48 hours I was approved and earning money. The instant pay feature is a lifesaver - I can cash out anytime I need funds."
+                    </p>
+                    <div class="author">
+                        <div class="author-avatar">SK</div>
+                        <div class="author-info">
+                            <h4>Sarah Kim</h4>
+                            <p>Part-Time Driver • Chicago, IL</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <div class="quote-icon">"</div>
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Best side hustle ever! I drive Friday and Saturday nights and make $600-800 every weekend. It paid off my credit card debt and now I'm saving for a house. Highly recommend!"
+                    </p>
+                    <div class="author">
+                        <div class="author-avatar">DJ</div>
+                        <div class="author-info">
+                            <h4>David Johnson</h4>
+                            <p>Weekend Driver • Houston, TX</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Ready to Start Earning?</h2>
+            <p>Join 5 million drivers worldwide. Sign up takes less than 10 minutes.</p>
+            <button class="cta-primary final-cta-btn" onclick="startDriving()">
+                🚗 Apply to Drive with Uber Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>Expert Job Match</h4>
+                    <p style="margin-top: 12px; line-height: 1.7; font-size: 14px;">
+                        Connecting talented professionals with career opportunities at America's top companies.
+                    </p>
+                </div>
+                <div>
+                    <h4>For Drivers</h4>
+                    <ul class="footer-links">
+                        <li><a href="#earnings">Earnings</a></li>
+                        <li><a href="#requirements">Requirements</a></li>
+                        <li><a href="#benefits">Benefits</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#partners">Partners</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#accessibility">Accessibility</a></li>
+                        <li><a href="#licenses">Licenses</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Expert Job Match. All rights reserved.</p>
+                <p style="margin-top: 8px; font-size: 12px; opacity: 0.7;">
+                    In partnership with Uber Technologies Inc. Independent contractor opportunity.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // CPA OFFER URL
+        const UBER_OFFER_URL = 'https://www.af9m8trk.com/5XT11ATR/YR9123FQ/';
+
+        function startDriving() {
+            console.log('🚗 Uber Driver Application - Redirecting to:', UBER_OFFER_URL);
+            
+            // Analytics (optional)
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'apply_click', {
+                    'event_category': 'Uber Driver',
+                    'event_label': 'Application Started',
+                    'value': 1
+                });
+            }
+            
+            window.location.href = UBER_OFFER_URL;
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
